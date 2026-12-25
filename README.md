@@ -1,7 +1,8 @@
 # fritzanity.github.io
 
-Static GitHub Pages site whose sole purpose is hosting the Tesla Fleet API
-third-party public key at:
+Static GitHub Pages site. `health/` holds the public privacy policy and terms
+for the owner's private Oura app (Lanman Health). It also hosts the Tesla Fleet
+API third-party public key at:
 
 `/.well-known/appspecific/com.tesla.3p.public-key.pem`
 
